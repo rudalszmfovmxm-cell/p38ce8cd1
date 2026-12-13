@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1797185184|3095054';
+const CACHE_VERSION = '1797185846|2959860';
 /** @type {string} */
 const CACHE_PREFIX = '제로 틸트 - Zero Til-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
